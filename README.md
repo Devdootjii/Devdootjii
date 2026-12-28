@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.gif" width="100%" alt="Divyansh Kumar — Technical Product Manager and AI System Architect, Team Devdoots">
+<img src="assets/hero.svg" width="100%" alt="Divyansh Kumar — Technical Product Manager and AI System Architect, Team Devdoots">
 
 <br>
 
