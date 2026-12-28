@@ -200,7 +200,7 @@ def build_langs(langs):
         lx, ly = bx0 + col * 268, 172 + row * 40
         c = COLORS.get(name, "#4A5C72")
         pct = 100 * v / tot
-        ptxt = f"{pct:.1f}%" if pct >= 0.1 else "<0.1%"
+        ptxt = f"{pct:.1f}%" if pct >= 0.1 else "&lt;0.1%"
         legend.append(
             f'    <circle cx="{lx+5}" cy="{ly-4}" r="5" fill="{c}"/>\n'
             f'    <text x="{lx+16}" y="{ly}" font-family="\'Segoe UI\',system-ui,Helvetica,sans-serif" font-size="13.5" fill="#9FB3C8">{name}</text>\n'

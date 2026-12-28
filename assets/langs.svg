@@ -40,5 +40,5 @@
     <text x="348" y="229" font-family="ui-monospace,Menlo,monospace" font-size="11.5" fill="#5A6E86">0.8%</text>
     <circle cx="605" cy="208" r="5" fill="#4A5C72"/>
     <text x="616" y="212" font-family="'Segoe UI',system-ui,Helvetica,sans-serif" font-size="13.5" fill="#9FB3C8">Other</text>
-    <text x="616" y="229" font-family="ui-monospace,Menlo,monospace" font-size="11.5" fill="#5A6E86"><0.1%</text>
+    <text x="616" y="229" font-family="ui-monospace,Menlo,monospace" font-size="11.5" fill="#5A6E86">&lt;0.1%</text>
 </svg>

@@ -49,6 +49,8 @@ My work sits in one narrow but useful gap: **taking a technology nobody has poin
 <tr>
 <td width="50%" valign="top">
 
+<img src="assets/card-sahayak.gif" width="100%" alt="Sahayak — waveform bars pulse while the voice helpdesk listens">
+
 ### 🗣️ Sahayak
 
 A phone number that answers in your own language. Ask about **PM-Kisan**, **Ayushman Bharat PM-JAY** or **MGNREGA** — every fact comes from official documents, and eligibility is decided by a rules engine, not by the model.
